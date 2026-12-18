@@ -4,8 +4,8 @@
 #   url: https://...                      # optional, makes the title a link
 #   image: /assets/img/projects/x.jpg     # optional, 4:3 thumbnail
 #   video: /assets/projects/x/clip.mp4    # optional, looping thumbnail instead of image
-#   meta: Supervised by [Prof. Name](https://...), Some Lab   # Markdown links work here
-#   duration: April – August 2026
+#   meta: Prof. [Name](https://...), Some Lab   # Markdown links work here
+#   duration: Apr – Aug 2026
 #   links:                                # optional, shown after the title as [name]
 #     - name: code
 #       url: https://github.com/...
@@ -13,12 +13,19 @@
 #   topics: [Topic A, Topic B]            # optional
 #   description: One or two sentences.    # optional, Markdown works
 
+- title: Sim-to-Real Visuomotor Policy Learning for Continuum Robots
+  video: /assets/projects/helix/rollout.mp4
+  meta: Prof. [Jessica Burgner-Kahrs](https://www.cs.toronto.edu/~jbk/), Continuum Robotics Lab
+  duration: Sep 2026 - Present
+  venue: Ongoing work
+  topics: [Continuum Robotics, Reinforcement Learning, Imitation Learning, Sim-to-Real]
+
 - title: Learning Invariant Representations Using Bisimulation with Actions for Efficient Reinforcement Learning
   video: /assets/projects/bid2/rollout.mp4
   links:
     - name: details
       url: /projects/bid2/
-  meta: Supervised by [Dr. Amey Pore](https://ameyapores.github.io/), MEDCVR Lab
-  duration: April – August 2026
-  venue: Toronto Robotics Conference 2026, Poster Session · 3rd Prize
+  meta: Dr. [Amey Pore](https://ameyapores.github.io/), MedCVR Lab
+  duration: Apr - Aug 2026
+  venue: 2026 Toronto Robotics Conference, Poster Session · 3rd Prize
   topics: [Reinforcement Learning, State Representation Learning]

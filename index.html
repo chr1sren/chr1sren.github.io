@@ -17,7 +17,6 @@ layout: default
 
   <div class="content">
     <section>
-      <h2>About</h2>
       <p>
         I'm an undergraduate at the University of Toronto studying Computer 
         Science and Applied Mathematics. I am interested in learning-based 
@@ -44,7 +43,7 @@ layout: default
 
     {% if site.data.projects.size > 0 %}
     <section>
-      <h2>Research Project</h2>
+      <h2>Research Projects</h2>
       {% for project in site.data.projects %}
       <article class="project">
         {% if project.video %}
@@ -61,7 +60,7 @@ layout: default
           </h3>
           {% if project.venue %}<div class="venue">{{ project.venue }}</div>{% endif %}
           <div class="meta">{{ project.meta | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% if project.duration %} · {{ project.duration }}{% endif %}</div>
-          {% if project.topics %}<div class="topics">{{ project.topics | join: ' · ' }}</div>{% endif %}
+          {% if project.topics %}<div class="topics">{{ project.topics | join: ', ' }}</div>{% endif %}
           {% if project.description %}{{ project.description | markdownify }}{% endif %}
         </div>
       </article>

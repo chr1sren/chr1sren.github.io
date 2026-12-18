@@ -42,8 +42,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 /* Section headings: small caps label with a rule running to the right */
 
 .content h2,
-.project-page h2,
-.gallery-head h1 {
+.project-page h2 {
   display: flex;
   align-items: center;
   gap: 14px;
@@ -54,8 +53,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   color: var(--muted);
 }
 .content h2::after,
-.project-page h2::after,
-.gallery-head h1::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.project-page h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 
 /* About page */
 
@@ -70,21 +68,18 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .content p { margin: 0 0 12px; }
 .content section > p { text-wrap: pretty; } /* avoids a last line with only a word or two */
 
-.project { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 20px; padding-block: 14px; }
+.project { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 20px; padding-block: 17px; }
 .project .thumb { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; background: var(--line); }
 .project h3 { margin: 0; font-size: 16px; font-weight: 600; line-height: 1.4; }
 .project h3 .link { margin-left: 4px; font-size: 14px; font-weight: 400; white-space: nowrap; }
-.project .venue, .project .meta, .project .topics { font-size: 14px; color: var(--muted); }
-.project .venue { font-style: italic; }
+.project .venue, .project .meta, .project .topics { font-size: 14px; line-height: 1.55; color: var(--muted); }
 .project p { margin: 6px 0 0; font-size: 15px; }
 
 /* Gallery: justified rows. Each photo's width grows in proportion to its
    aspect ratio (--r), so every photo in a row ends up the same height. */
 
-.gallery-head { padding-block: 36px 18px; }
-.gallery-head p { margin: 0; color: var(--muted); font-size: 15px; }
 
-.gallery { display: flex; flex-wrap: wrap; gap: 8px; padding-bottom: 64px; }
+.gallery { display: flex; flex-wrap: wrap; gap: 8px; padding-block: 36px 64px; }
 .gallery::after { content: ""; flex-grow: 999; } /* keeps the last row from stretching */
 
 .photo { position: relative; flex: var(--r) 1 calc(var(--r) * 210px); margin: 0; overflow: hidden; border-radius: 2px; }
